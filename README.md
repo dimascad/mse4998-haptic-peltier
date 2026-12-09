@@ -10,7 +10,7 @@ Firmware (C++, Arduino framework, PlatformIO) for a magnet-and-coil haptic actua
 | `lab3_peltier_drive/` | Direct-current Peltier drive: `a`/`b` direction, `p` duty, `o` off, `t` idle shutoff, `r` timed run, `m` readout interval, `R`/`k` divider settings |
 | `notebooks/` | Colab notebook with listings, instructions, the thermistor conversion and data plots |
 | `tools/` | Python helpers: reading logger, live logger, Marimo bench panel |
-| `data/` | Peltier voltage sweep and cool-down (4 Nov 2026) |
+| `data/` | Peltier voltage sweep and cool-down (4 Nov 2026); ESP32 divider-node voltage traces (2 Dec 2026) |
 | `docs/` | Wiring diagrams, test card, fault guide, draft group report |
 
 ## Build and upload
